@@ -1,0 +1,10 @@
+qwen4-mlx-thai-head
+Copyright 2026 HaloEndeavor (halochamp)
+
+This product includes software and calibration artifacts adapted from:
+- centillex/Qwen4-35B-A3B-TH-GGUF (Wisp v3.3-rank3, Apache License 2.0)
+  by Chanwit Kaewkasi (centillex):
+  https://huggingface.co/centillex/Qwen4-35B-A3B-TH-GGUF
+  https://github.com/centillex-labs/wisp
+
+Licensed under the Apache License, Version 2.0.
